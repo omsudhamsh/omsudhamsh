@@ -15,8 +15,6 @@
 &nbsp;
 [![X](https://img.shields.io/badge/X-@om__sudhamsh-111114?style=for-the-badge&logo=x&logoColor=f3f2ee&labelColor=0b0b0c)](https://x.com/om_sudhamsh)
 &nbsp;
-[![Threads](https://img.shields.io/badge/THREADS-Follow-111114?style=for-the-badge&logo=threads&logoColor=f3f2ee&labelColor=0b0b0c)](https://threads.net/@om_sudhamsh)
-&nbsp;
 [![Email](https://img.shields.io/badge/EMAIL-Say%20Hi-111114?style=for-the-badge&logo=gmail&logoColor=dfff5b&labelColor=0b0b0c)](mailto:omsudhamsh@gmail.com)
 
 </div>
