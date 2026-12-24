@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faf9f5"/>
+      <stop offset="50%" stop-color="#f5f4ee"/>
+      <stop offset="100%" stop-color="#f2f1f8"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dfff5b" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#dfff5b" stop-opacity="0.45"/>
+      <stop offset="68%" stop-color="#c4b5fd" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#c4b5fd" stop-opacity="0.22"/>
+      <stop offset="78%" stop-color="#b8e84a" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#b8e84a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect x="0.5" y="0.5" width="879" height="103" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .drift1 { animation: d1 9s ease-in-out infinite; }
+    .drift2 { animation: d2 11s ease-in-out infinite; }
+    @keyframes d1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    @keyframes d2 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(24px); }
+    }
+    .tw { animation: tw 3.4s ease-in-out infinite; transform-origin: center; }
+    @keyframes tw {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <g clip-path="url(#fc)">
+    <rect width="880" height="104" fill="url(#bg)"/>
+    <path class="drift1" d="M-40 72 Q 180 28 420 66 T 940 58 L 940 120 L -40 120 Z" fill="url(#wave1)"/>
+    <path class="drift2" d="M-40 84 Q 240 44 480 76 T 940 70 L 940 120 L -40 120 Z" fill="url(#wave2)"/>
+    <path d="M168 38 L169.5 42.5 L174 44 L169.5 45.5 L168 50 L166.5 45.5 L162 44 L166.5 42.5 Z" fill="#658a00" class="tw"/>
+    <path d="M712 46 L713.5 50.5 L718 52 L713.5 53.5 L712 58 L710.5 53.5 L706 52 L710.5 50.5 Z" fill="#7c5ce7" class="tw" style="animation-delay:1.4s"/>
+    <text x="440" y="45" text-anchor="middle" class="sans" font-size="16" font-weight="600" fill="#111113" letter-spacing="-0.2">Thanks for stopping by. Let’s build something worth shipping.</text>
+    <text x="440" y="69" text-anchor="middle" class="mono" font-size="11" fill="#65655e" letter-spacing="0.9">SHIP IT · LEARN FROM IT · ITERATE ✦</text>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="102.5" rx="18" stroke="#dedcd2" stroke-width="1"/>
+</svg>

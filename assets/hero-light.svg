@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="272" viewBox="0 0 880 272" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="880" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faf9f5"/>
+      <stop offset="60%" stop-color="#f5f4ee"/>
+      <stop offset="100%" stop-color="#f2f1f8"/>
+    </linearGradient>
+    <radialGradient id="auraLime" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(712 138) rotate(90) scale(165 215)">
+      <stop offset="0%" stop-color="#dfff5b" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#dfff5b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#dfff5b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraLav" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(90) scale(170 280)">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#c4b5fd" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="880" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dedcd2"/>
+      <stop offset="55%" stop-color="#e4e2d8"/>
+      <stop offset="100%" stop-color="#c7c2e2"/>
+    </linearGradient>
+    <linearGradient id="botBody" x1="652" y1="86" x2="772" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ecebe4"/>
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="670" y1="112" x2="754" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#202026"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7fa300" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7fa300" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7c5ce7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#111113" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="879" height="271" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+
+    .float-bot { animation: floatBot 4.6s ease-in-out infinite; transform-origin: 712px 144px; }
+    @keyframes floatBot {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    .shadow-pulse { animation: shadowPulse 4.6s ease-in-out infinite; transform-origin: 712px 212px; }
+    @keyframes shadowPulse {
+      0%, 100% { transform: scaleX(1); opacity: 0.14; }
+      50% { transform: scaleX(0.84); opacity: 0.08; }
+    }
+
+    .orbit { animation: spinSlow 24s linear infinite; transform-origin: 712px 144px; }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .orbit-rev { animation: spinRev 18s linear infinite; transform-origin: 712px 144px; }
+    @keyframes spinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    .blink { animation: blinkEye 5.2s ease-in-out infinite; transform-origin: center; }
+    @keyframes blinkEye {
+      0%, 44%, 48%, 92%, 96%, 100% { transform: scaleY(1); }
+      46%, 94% { transform: scaleY(0.12); }
+    }
+
+    .live-dot { animation: ping 2.2s ease-out infinite; transform-origin: 653px 37px; }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.75; }
+      75%, 100% { transform: scale(2.8); opacity: 0; }
+    }
+
+    .spark1 { animation: twinkle 3.6s ease-in-out infinite; }
+    .spark2 { animation: twinkle 4.4s ease-in-out infinite 1.1s; }
+    .spark3 { animation: twinkle 3.9s ease-in-out infinite 2.2s; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.75); }
+      50% { opacity: 1; transform: scale(1.1); }
+    }
+
+    .role { opacity: 0; animation: roleCycle 15s ease-in-out infinite; }
+    .r1 { animation-delay: -0.5s; }
+    .r2 { animation-delay: 2.5s; }
+    .r3 { animation-delay: 5.5s; }
+    .r4 { animation-delay: 8.5s; }
+    .r5 { animation-delay: 11.5s; }
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(7px); }
+      3.5%, 19.5% { opacity: 1; transform: translateY(0px); }
+      23.5%, 100% { opacity: 0; transform: translateY(-7px); }
+    }
+
+    .shimmer { animation: glide 7s ease-in-out infinite; }
+    @keyframes glide {
+      0% { transform: translateX(-260px); opacity: 0; }
+      20%, 80% { opacity: 0.85; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="880" height="272" fill="url(#bg)"/>
+    <rect width="880" height="272" fill="url(#grid)"/>
+    <rect width="880" height="272" fill="url(#auraLav)"/>
+    <rect width="880" height="272" fill="url(#auraLime)"/>
+
+    <rect x="0" y="0" width="220" height="2.5" fill="url(#shine)" class="shimmer"/>
+
+    <!-- Top meta bar -->
+    <circle cx="38" cy="37" r="4.5" fill="#d3d1c8"/>
+    <circle cx="53" cy="37" r="4.5" fill="#d3d1c8"/>
+    <circle cx="68" cy="37" r="4.5" fill="#658a00"/>
+    <text x="86" y="41" class="mono" font-size="11.5" fill="#6b6b64" letter-spacing="0.4">omsudhamsh / README.md</text>
+
+    <!-- Live status pill -->
+    <rect x="637" y="23" width="205" height="28" rx="14" fill="#ffffff" stroke="#dddbd2" stroke-width="1"/>
+    <circle cx="653" cy="37" r="4" fill="#658a00" class="live-dot"/>
+    <circle cx="653" cy="37" r="4" fill="#658a00"/>
+    <text x="665" y="41" class="mono" font-size="10.8" fill="#2a2a2e" letter-spacing="0.2">open to collaborate · IN</text>
+
+    <!-- Left hero content -->
+    <g transform="translate(40, 86)">
+      <text x="0" y="0" class="mono" font-size="11.5" fill="#527000" letter-spacing="2.2">✦ HELLO, WORLD</text>
+      <text x="0" y="46" class="sans" font-size="40" font-weight="700" fill="#111113" letter-spacing="-1.1">Om Sudhamsh Padma</text>
+
+      <!-- Animated rotating subtitle -->
+      <g transform="translate(0, 79)">
+        <text x="0" y="0" class="sans role r1" font-size="17" font-weight="500" fill="#52524c">AI &amp; ML Engineer · <tspan fill="#425d00" font-weight="600">B.Tech CS @ CMRCET</tspan></text>
+        <text x="0" y="0" class="sans role r2" font-size="17" font-weight="500" fill="#52524c">RAG Pipelines &amp; <tspan fill="#5b46c4" font-weight="600">Evidence-First LLM Systems</tspan></text>
+        <text x="0" y="0" class="sans role r3" font-size="17" font-weight="500" fill="#52524c">Team Lead <tspan fill="#425d00" font-weight="600">@ AeroneX</tspan> · Hackathon Builder</text>
+        <text x="0" y="0" class="sans role r4" font-size="17" font-weight="500" fill="#52524c">Competitive Programmer · <tspan fill="#5b46c4" font-weight="600">Java &amp; Python</tspan></text>
+        <text x="0" y="0" class="sans role r5" font-size="17" font-weight="500" fill="#52524c">Builder first, learner always · <tspan fill="#425d00" font-weight="600">Ship &amp; iterate</tspan></text>
+      </g>
+
+      <!-- Subtle pill metadata row -->
+      <g transform="translate(0, 108)">
+        <rect x="0" y="0" width="132" height="27" rx="8" fill="#ffffff" stroke="#dddbd2"/>
+        <text x="14" y="17.5" class="mono" font-size="11" fill="#323236">Hyderabad, IN</text>
+
+        <rect x="142" y="0" width="150" height="27" rx="8" fill="#ffffff" stroke="#dddbd2"/>
+        <text x="156" y="17.5" class="mono" font-size="11" fill="#323236">Applied AI &amp; RAG</text>
+
+        <rect x="302" y="0" width="138" height="27" rx="8" fill="#eef9b8" stroke="#c8df66"/>
+        <text x="316" y="17.5" class="mono" font-size="11" fill="#3a5200">PyTorch · Python</text>
+      </g>
+
+      <text x="0" y="159" class="mono" font-size="11" fill="#6f6f67" letter-spacing="0.3">“Ship it. Learn from it. Iterate.”</text>
+    </g>
+
+    <!-- Right cute aura companion mascot -->
+    <g>
+      <g class="orbit">
+        <circle cx="712" cy="144" r="78" fill="none" stroke="#658a00" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 8"/>
+        <circle cx="712" cy="66" r="3.5" fill="#658a00"/>
+        <circle cx="790" cy="144" r="2.2" fill="#7c5ce7" opacity="0.85"/>
+      </g>
+      <g class="orbit-rev">
+        <ellipse cx="712" cy="144" rx="96" ry="44" transform="rotate(-18 712 144)" fill="none" stroke="#7c5ce7" stroke-opacity="0.22" stroke-width="1"/>
+        <circle cx="622" cy="173" r="2.6" fill="#7c5ce7"/>
+      </g>
+
+      <path d="M620 96 L622.5 103.5 L630 106 L622.5 108.5 L620 116 L617.5 108.5 L610 106 L617.5 103.5 Z" fill="#658a00" class="spark1" style="transform-origin:620px 106px"/>
+      <path d="M806 90 L807.8 95.2 L813 97 L807.8 98.8 L806 104 L804.2 98.8 L799 97 L804.2 95.2 Z" fill="#7c5ce7" class="spark2" style="transform-origin:806px 97px"/>
+      <path d="M798 196 L799.6 200.4 L804 202 L799.6 203.6 L798 208 L796.4 203.6 L792 202 L796.4 200.4 Z" fill="#658a00" class="spark3" style="transform-origin:798px 202px"/>
+
+      <ellipse cx="712" cy="212" rx="40" ry="6" fill="#111113" class="shadow-pulse"/>
+
+      <g class="float-bot">
+        <line x1="712" y1="88" x2="712" y2="75" stroke="#c8c6bc" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="712" cy="72" r="5" fill="#dfff5b" stroke="#658a00" stroke-width="1"/>
+        <circle cx="710.5" cy="70.5" r="1.4" fill="#ffffff" opacity="0.9"/>
+
+        <rect x="647" y="128" width="10" height="24" rx="5" fill="#e6e4dc" stroke="#cfcdc3"/>
+        <rect x="767" y="128" width="10" height="24" rx="5" fill="#e6e4dc" stroke="#cfcdc3"/>
+
+        <rect x="655" y="88" width="114" height="96" rx="34" fill="url(#botBody)" stroke="#d2d0c6" stroke-width="1.5"/>
+        <path d="M684 94 H740" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2" stroke-linecap="round"/>
+
+        <rect x="670" y="109" width="84" height="54" rx="18" fill="url(#visorGrad)" stroke="#2c2c34" stroke-width="1.2"/>
+
+        <g class="blink" style="transform-origin: 712px 132px;">
+          <rect x="687" y="122" width="12" height="19" rx="6" fill="#dfff5b"/>
+          <circle cx="690.5" cy="126.5" r="2.1" fill="#ffffff" opacity="0.9"/>
+          <rect x="725" y="122" width="12" height="19" rx="6" fill="#dfff5b"/>
+          <circle cx="728.5" cy="126.5" r="2.1" fill="#ffffff" opacity="0.9"/>
+        </g>
+
+        <ellipse cx="682" cy="146" rx="4.5" ry="2.2" fill="#c4b5fd" opacity="0.55"/>
+        <ellipse cx="742" cy="146" rx="4.5" ry="2.2" fill="#c4b5fd" opacity="0.55"/>
+        <path d="M706 146 Q712 151.5 718 146" stroke="#dfff5b" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+        <rect x="698" y="171" width="28" height="4" rx="2" fill="#658a00" opacity="0.45"/>
+
+        <circle cx="654" cy="176" r="6" fill="#ffffff" stroke="#d2d0c6"/>
+        <circle cx="770" cy="171" r="6" fill="#ffffff" stroke="#d2d0c6"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="878.5" height="270.5" rx="22" stroke="url(#borderGrad)" stroke-width="1.2"/>
+</svg>

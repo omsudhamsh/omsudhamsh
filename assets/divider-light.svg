@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="24" viewBox="0 0 880 24" fill="none">
+  <defs>
+    <linearGradient id="line" x1="0" y1="12" x2="880" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0ded4" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#e0ded4" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#cfcdc2" stop-opacity="1"/>
+      <stop offset="82%" stop-color="#e0ded4" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#e0ded4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#658a00" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#658a00" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7c5ce7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sweep { animation: sweep 5.8s ease-in-out infinite; }
+    @keyframes sweep {
+      0% { transform: translateX(-180px); opacity: 0; }
+      20%, 80% { opacity: 1; }
+      100% { transform: translateX(880px); opacity: 0; }
+    }
+    .twinkle { animation: tw 3.8s ease-in-out infinite; transform-origin: 440px 12px; }
+    @keyframes tw {
+      0%, 100% { opacity: 0.45; transform: scale(0.85); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+  </style>
+  <rect x="0" y="11.5" width="880" height="1" fill="url(#line)"/>
+  <rect x="0" y="11" width="180" height="2" rx="1" fill="url(#pulse)" class="sweep"/>
+  <rect x="424" y="6" width="32" height="12" fill="#ffffff"/>
+  <path d="M440 5 L441.8 10.2 L447 12 L441.8 13.8 L440 19 L438.2 13.8 L433 12 L438.2 10.2 Z" fill="#658a00" class="twinkle"/>
+</svg>
